@@ -23,7 +23,7 @@
 ### 🌐 Explore My Stuff:
 
 [![Check out my Website](https://img.shields.io/badge/Check%20out%20my-Website-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://prinuvinod.github.io/My-Website/)
-[![View Resume](https://img.shields.io/badge/View-Resume-9cf?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1wRQ-uMUKFwVUDZXZlZWJWev5tv-_YQx6/view?usp=sharing)
+[![View Resume](https://img.shields.io/badge/View-Resume-9cf?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/19ZJDQLg3KB32chiUDmnXUqQXak1H9-Nf/view?usp=sharing)
 
 ---
 
